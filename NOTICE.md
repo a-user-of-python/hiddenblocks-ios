@@ -20,5 +20,4 @@ affiliated with or endorsed by the Scratch Foundation, the TurboWarp
 project, or the PenguinMod project.
 
 The Swift wrapper code in this repository (app shell, loopback server,
-CI/offline tooling) is **all rights reserved** — © user. Viewing only;
-no use, copying, or redistribution without written permission.
+CI/offline tooling) is licensed under the **MIT License** — see `LICENSE`.
