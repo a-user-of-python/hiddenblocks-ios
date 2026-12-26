@@ -71,4 +71,4 @@ to install. Bundle id: `com.user.hiddenblocks`.
 
 See `NOTICE.md`. The bundled editor is GPL-3.0 (its license text is
 bundled inside the app as `Web/LICENSE-GPL-3.0.txt`); the Swift
-wrapper code in this repo is MIT-licensed (see `LICENSE`).
+wrapper code in this repo is Apache-2.0-licensed (see `LICENSE`).
